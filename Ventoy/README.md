@@ -93,3 +93,14 @@ sudo ./deploy_four_tier_persistence.sh
 ```bash
 sudo /scripts/rescue_suite_launcher.sh
 ```
+
+---
+
+## 6. Additional Audited USB Keys & Recent Documentation (December 2026)
+
+In addition to the 128 GB **Ventoy 1** baseline documented above, the following documents and checksums track the **64 GB Samsung Flash Drive** (`Id.txt`: `A37451CD-AB99-4AAB-849F-D664447397C4`, MBR `7bb13ec1`, Ventoy `1.1.10`) and Rescuezilla `2.6.2` verification assets:
+
+* [`usb_key_audit_and_bootability_report_2026-12-27.md`](./usb_key_audit_and_bootability_report_2026-12-27.md) — Windows read-only audit, Linux `HP EliteBook 8470p` USB 3.0 (`xhci_hcd`) enumeration diagnosis, non-destructive `Ventoy2Disk.sh -u /dev/sdb` update, and verified QEMU Legacy BIOS (`-snapshot`) boot test.
+* [`session_technical_notes_2026-12-28.md`](./session_technical_notes_2026-12-28.md) — Complete chronological record of the 2026-12-27/28 diagnosis, repair, QEMU mouse-grab escape (`Ctrl + Alt + G` / `-usb -device usb-tablet`), and file changes.
+* [`rescuezilla-2.6.2-md5sums.txt`](./rescuezilla-2.6.2-md5sums.txt) — Archived MD5 checksums for Rescuezilla `2.6.2` `.deb` and 64-bit ISO releases.
+* [`../docs/artifact_archive_manifest_2026-12-28.md`](../docs/artifact_archive_manifest_2026-12-28.md) — Full manifest of conversational artifacts scanned, copied, and deduplicated across `devices/`.
